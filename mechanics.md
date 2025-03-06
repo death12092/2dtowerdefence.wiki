@@ -1,7 +1,7 @@
 mechanics are:
 
 spawning turrets on specified platforms. this is an important mechanic because otherwise there would be no easy way to spawn the turrets as it is easier than trying to allow turrets placed anywhere apart from the path for the enemies.
-![image](https://github.com/user-attachments/assets/641fdb47-4711-4a91-a612-3cb1fc193c5b)
+![alt text](https://github.com/user-attachments/assets/641fdb47-4711-4a91-a612-3cb1fc193c5b)
 
 
 spawning enemies at one side of the screen and the move to the other. this is the simple way to describing how the enemies move
