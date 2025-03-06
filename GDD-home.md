@@ -13,12 +13,7 @@ Turrets
 
 Enemies
 
-Oath
-
-Flow charts:
-![image](https://github.com/user-attachments/assets/438d7508-5f47-458d-8b5a-67870d9b6f19)
-
-
+Path
 
 Pseudocode:
 
