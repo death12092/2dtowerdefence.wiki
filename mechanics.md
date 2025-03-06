@@ -9,10 +9,8 @@ turrets ai for aiming and shooting. so the turret needs to identify what is an e
 
 ![enemyspawning](https://github.com/user-attachments/assets/036716a3-614b-42e1-b890-29d8cbaec5f8)
 
-health of green rectangle. the green rectangle is the point you have to defend so having enemies touch it is bad.
+health of green rectangle. the green rectangle is the point you have to defend so having enemies touch it is bad. as you will loose.
 
-enemy damage to health touching green rectangle
-
-turret damage to enemies via bullets
+turret damage to enemies via bullets so the turret shoots a projectile at the enemies when it touches the enemies it it will kill the enemy or at least damage it.
 
 
