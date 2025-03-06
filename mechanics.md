@@ -5,7 +5,8 @@ spawning turrets on specified platforms. this is an important mechanic because o
 
 spawning enemies at one side of the screen and the move to the other. this is the simple way to describing how the enemies move from one end of the path to the other.
 
-turrets ai for aiming and shooting. so the turret needs to identify what is an enemy and which one is the first in the que to be targeted andhten target that one and shoot it and actuary hit the target.
+turrets ai for aiming and shooting. so the turret needs to identify what is an enemy and which one is the first in the que to be targeted and then target that one and shoot it and actuary hit the target.
+
 ![turret shooting](https://github.com/user-attachments/assets/8b8fad60-1545-43a2-9014-692fd937aa11)
 
 health of green rectangle. the green rectangle is the point you have to defend so having enemies touch it is bad.
