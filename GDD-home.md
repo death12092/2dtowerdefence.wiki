@@ -6,4 +6,15 @@ flow charts:
 ![image](https://github.com/user-attachments/assets/8343b975-8e7f-464f-9372-c07fd793a68a)
 
 pseudocode:
-
+1.menu loads 2 buttons exit and start.
+2.when start is clicked the map will load.
+3.when exit is clicked the game closes.
+4.once map loaded the turret menu, health and start wave button will also be loaded.
+5.can click a turret and chooses spawning platform and place turret to be placed there.
+6.once start wave is clicked enemies will spawn.
+7.enemies will follow select path set on map.
+8.if enemy is killed by turrets gives money to player.
+9.if enemy reaches end  take damage to health.
+10. after wave dead/gotten threw wave ends and now more turrets can be bought.
+11. loop 5-10 till health reaches 0.
+12 health reaches 0 you loose goes back to menu.
