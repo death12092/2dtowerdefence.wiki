@@ -7,7 +7,7 @@ spawning enemies at one side of the screen and the move to the other. this is th
 
 turrets ai for aiming and shooting. so the turret needs to identify what is an enemy and which one is the first in the que to be targeted and then target that one and shoot it and actuary hit the target.
 
-![Uploading enemyspawning.gif…]()
+![enemyspawning](https://github.com/user-attachments/assets/036716a3-614b-42e1-b890-29d8cbaec5f8)
 
 health of green rectangle. the green rectangle is the point you have to defend so having enemies touch it is bad.
 
