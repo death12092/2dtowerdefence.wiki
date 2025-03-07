@@ -1,7 +1,7 @@
 art ideas:
 all will be very simple. almost as simple as the tower defence game the tower:
 ![image](https://github.com/user-attachments/assets/81e4cff5-09af-4add-835c-75324f74b355)
-Google. (n.d.). The tower - Idle Tower Defense – Apps on Google Play. Google. https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en_GB&pli=1 
+(The tower - Idle Tower Defense – Apps on Google Play)
 
 so enemies will be red squares. similar to the tower however instead of empty squares they will be full red squares.
 
