@@ -19,3 +19,5 @@ week 2 - write 1 script
 week 3 - write one script and deal ti game compiling error
 
 week 4 - fix compiling error wright more GDD
+
+week 5 - finnish and fix code finnish GDD
